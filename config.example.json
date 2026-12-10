@@ -1,0 +1,99 @@
+{
+  "api": {
+    "google_calendar_api_base_url": "https://www.googleapis.com/calendar/v3",
+    "google_calendar_oauth_token": ""
+  },
+  "day": [
+    {
+      "label": "Wake up",
+      "time": "7:00 am"
+    },
+    {
+      "label": "Breakfast",
+      "time": "7:30 am"
+    },
+    {
+      "label": "Brush teeth",
+      "time": "8:00 am"
+    },
+    {
+      "label": "School",
+      "time": "8:30 am"
+    },
+    {
+      "label": "Play time",
+      "time": "4:00 pm"
+    },
+    {
+      "label": "Dinner",
+      "time": "6:00 pm"
+    },
+    {
+      "label": "Story time",
+      "time": "7:00 pm"
+    },
+    {
+      "label": "Bed",
+      "time": "7:30 pm"
+    }
+  ],
+  "demo": true,
+  "family_name": "The Wattle Family (made-up demo family)",
+  "gemini": {
+    "api_key": "",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+    "model": "gemini-3.8-flash",
+    "pro_model": "gemini-3-pro"
+  },
+  "members": [
+    {
+      "name": "Sam",
+      "role": "Mum"
+    },
+    {
+      "name": "Lee",
+      "role": "Dad"
+    },
+    {
+      "age": 9,
+      "name": "Mia",
+      "role": "Child"
+    },
+    {
+      "age": 6,
+      "name": "Noah",
+      "role": "Child"
+    }
+  ],
+  "note": "Sample data only. No real people, no real appointments, no real personal data. Edit the names, times and routines to suit your own family.",
+  "product": "Garland Family Calendar & Routine Board",
+  "routines": {
+    "afterSchool": [
+      "Hang up your bag",
+      "Wash your hands",
+      "Eat a snack",
+      "Do your homework",
+      "Play outside",
+      "Help set the table"
+    ],
+    "bed": [
+      "Have a bath or shower",
+      "Brush your teeth",
+      "Put on pyjamas",
+      "Read a story",
+      "Say good night",
+      "Lights out"
+    ],
+    "morning": [
+      "Wake up",
+      "Eat breakfast",
+      "Brush teeth",
+      "Get dressed",
+      "Pack your school bag",
+      "Put your shoes on"
+    ]
+  },
+  "version": "1.3.2",
+  "voice_on": true,
+  "voice_rate": 0.85
+}
